@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif !important;
+}
+.shadow-1{
+    position: absolute !important;
+    top: -330px !important;
+    left: -300px !important;
+    width: 679px !important;
+    height: 679px !important;
+    background: #8EADD53D !important;
+    filter: blur(100px);
+    border-radius: 50% !important;
+    z-index: 0 !important;
+}
+.shadow-2{
+    position: absolute !important;
+    top: 250px !important;
+    right: -300px !important;
+    width: 679px !important;
+    height: 679px !important;
+    background: #8EADD53D !important;
+    filter: blur(100px);
+    border-radius: 50% !important;
+    z-index: 0 !important;
+}
+.hero {
+    p{
+        font-size: 18px !important;
+    }
+    h1{
+        font-size: 64px !important;
+    }
+}
+.btn{
+    background-color: #8EADD5 !important;
+    border: #8EADD5 !important;
+}
+.apps{
+    max-width: 900px !important;
+}
+.fs48{
+    font-size: 48px !important;
+}
+.lh27{
+    line-height: 27.5px !important;
+}
+.rwohts{
+    width: 440px !important;
+}
+.cards{
+    background-color: #DEDCDB80 !important;
+    border-radius: 16px !important;
+    max-height: 334px !important;
+    width: 345px !important;
+}
+.cards p,h5{
+    color: #272D38 !important;
+}
+.cards h5{
+    margin-bottom: 27px !important;
+}
+.carousel-indicators{
+    position: static !important;
+    display: flex !important;
+    justify-content: center !important;
+    margin-top: 40px !important;
+}
+.carousel-indicators button {
+    width: 16px !important;
+    height: 16px !important;
+    border: 3px solid #8EADD5 !important;
+    border-radius: 50% !important;
+    opacity: 1 !important;
+    
+}
+.carousel-indicators .active{
+        background-color: #8EADD5 !important;
+        width: 24px !important;
+        height: 24px !important;
+        
+    }
+#carouselExampleCaptions{
+    p{
+        font-size: 14px !important;
+        font-weight: 300 !important;
+    }
+}
+
+@media screen and (max-width:899.98px) {
+    .shadow-1 , .shadow-2{
+        width: 449px !important;
+        height: 449px !important;
+        filter: blur(50px) !important;
+    }
+    .shadow-1{
+        top: -220px !important;
+        left: -200px !important;
+    }
+    .shadow-2{
+        top: 600px !important;
+        left: 280px !important;
+    }
+    /* .shadow-2{
+        width: 449px !important;
+        height: 449px !important;
+        filter: blur(50px) !important;
+    } */
+    .hero {
+        h1{
+            font-size: 40px !important;
+            margin-top: 24px !important;
+        }
+}
+    .brand-md-capitalize{
+        text-transform: capitalize !important;
+    }
+    .arrow a img{
+        transform: rotate(90deg);
+    }
+    .rwohts{
+    width: 380px !important;
+}
+    .cards{
+        width: 374px !important;
+    }
+.fs48{
+    font-size: 32px !important;
+}
+}
